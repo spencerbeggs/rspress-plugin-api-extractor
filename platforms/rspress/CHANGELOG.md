@@ -1,5 +1,30 @@
 # rspress-plugin-api-extractor
 
+## 0.21.9
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effect/platform-node | dependency | updated | 4.1.6 | 4.1.7 |
+| @effected/config-file | dependency | updated | 0.30.0 | 0.31.1 |
+| @effected/files | dependency | updated | 0.3.0 | 0.4.0 |
+| @effected/markdown | dependency | updated | 0.30.0 | 0.32.0 |
+| @effected/memfs | dependency | updated | 0.27.0 | 0.28.0 |
+| @effected/package-json | dependency | updated | 0.32.2 | 0.32.3 |
+| @effected/pnpm | dependency | updated | 0.1.2 | 0.1.3 |
+| @effected/tsconfig-json | dependency | updated | 0.24.0 | 0.25.0 |
+| @effected/walker | dependency | updated | 0.31.0 | 0.32.0 |
+| @effected/xdg | dependency | updated | 0.23.0 | 0.24.0 |
+| @effected/yaml | dependency | updated | 0.30.0 | 0.31.0 |
+| @microsoft/api-extractor-model | dependency | updated | ^7.33.16 | ^7.33.17 |
+| @tsdoctor/bundle | dependency | updated | 0.9.9 | 0.9.10 |
+| @tsdoctor/model | dependency | updated | 0.10.10 | 0.10.11 |
+| @tsdoctor/pages | dependency | updated | 0.5.12 | 0.5.13 |
+| @tsdoctor/registry | dependency | updated | 0.7.10 | 0.7.11 |
+| @tsdoctor/vfs | dependency | updated | 0.7.8 | 0.7.9 |
+| effect | dependency | updated | 4.1.6 | 4.1.7 |
+
 ## 0.21.8
 
 ### Dependencies
