@@ -86,11 +86,9 @@ const STRINGIFY_OPTIONS = YamlStringifyOptions.make({
  * @public
  */
 export function parseFrontmatter(source: string): ParsedFrontmatter {
-	// The kit's grammar treats offset 0 as the fence position, so a leading BOM
-	// would hide the block. Strip it first, as gray-matter did.
-	const text = source.charCodeAt(0) === 0xfeff ? source.slice(1) : source;
-
-	const split = FrontmatterSource.split(text);
+	// A leading BOM would hide the block from the offset-0 fence scan; skip it
+	// as gray-matter did. `body` never carries the skipped mark.
+	const split = FrontmatterSource.split(source, { bom: "skip" });
 	if (split.frontmatter === undefined || split.frontmatter.format !== "yaml") {
 		return { data: {}, content: split.body };
 	}
