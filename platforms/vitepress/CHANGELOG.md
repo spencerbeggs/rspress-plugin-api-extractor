@@ -1,5 +1,24 @@
 # vitepress-plugin-api-extractor
 
+## 0.6.10
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/config-file | dependency | updated | 0.31.1 | 0.32.0 |
+| @effected/files | dependency | updated | 0.4.0 | 0.5.0 |
+| @effected/kit | dependency | updated | 0.14.0 | 0.15.0 |
+| @effected/markdown | dependency | updated | 0.32.0 | 0.33.0 |
+| @effected/package-json | dependency | updated | 0.32.3 | 0.33.0 |
+| @effected/xdg | dependency | updated | 0.24.0 | 0.25.0 |
+| @tsdoctor/bundle | dependency | updated | 0.9.10 | 0.9.11 |
+| @tsdoctor/model | dependency | updated | 0.10.11 | 0.10.12 |
+| @tsdoctor/pages | dependency | updated | 0.5.13 | 0.5.14 |
+| @tsdoctor/registry | dependency | updated | 0.7.11 | 0.7.12 |
+| @tsdoctor/seo | dependency | updated | 0.6.5 | 0.6.6 |
+| @tsdoctor/vfs | dependency | updated | 0.7.9 | 0.7.10 |
+
 ## 0.6.9
 
 ### Dependencies

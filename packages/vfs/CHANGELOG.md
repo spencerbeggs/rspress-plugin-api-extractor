@@ -1,5 +1,13 @@
 # @tsdoctor/vfs
 
+## 0.7.10
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/kit | dependency | updated | 0.14.0 | 0.15.0 |
+
 ## 0.7.9
 
 ### Dependencies
