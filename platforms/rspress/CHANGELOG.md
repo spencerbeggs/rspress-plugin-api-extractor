@@ -1,5 +1,25 @@
 # rspress-plugin-api-extractor
 
+## 0.21.11
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/config-file | dependency | updated | 0.32.0 | 0.33.0 |
+| @effected/files | dependency | updated | 0.5.0 | 0.6.0 |
+| @effected/memfs | dependency | updated | 0.28.0 | 0.29.0 |
+| @effected/package-json | dependency | updated | 0.33.0 | 0.33.1 |
+| @effected/pnpm | dependency | updated | 0.1.3 | 0.1.4 |
+| @effected/tsconfig-json | dependency | updated | 0.25.0 | 0.26.0 |
+| @effected/walker | dependency | updated | 0.32.0 | 0.33.0 |
+| @effected/xdg | dependency | updated | 0.25.0 | 0.26.0 |
+| @tsdoctor/bundle | dependency | updated | 0.9.11 | 0.9.12 |
+| @tsdoctor/model | dependency | updated | 0.10.12 | 0.10.13 |
+| @tsdoctor/pages | dependency | updated | 0.5.14 | 0.5.15 |
+| @tsdoctor/registry | dependency | updated | 0.7.12 | 0.7.13 |
+| @tsdoctor/vfs | dependency | updated | 0.7.10 | 0.7.11 |
+
 ## 0.21.10
 
 ### Dependencies

@@ -1,5 +1,14 @@
 # @tsdoctor/model
 
+## 0.10.13
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @tsdoctor/vfs | dependency | updated | 0.7.10 | 0.7.11 |
+| @effected/tsconfig-json | peerDependency | updated | ^0.25.0 | ^0.26.0 |
+
 ## 0.10.12
 
 ### Dependencies
