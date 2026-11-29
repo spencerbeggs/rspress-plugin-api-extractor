@@ -1,5 +1,16 @@
 # @tsdoctor/pages
 
+## 0.5.14
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @tsdoctor/model | dependency | updated | 0.10.11 | 0.10.12 |
+| @tsdoctor/seo | dependency | updated | 0.6.5 | 0.6.6 |
+| @effected/markdown | peerDependency | updated | ^0.32.0 | ^0.33.0 |
+| @effected/package-json | peerDependency | updated | ^0.32.0 | ^0.33.0 |
+
 ## 0.5.13
 
 ### Dependencies

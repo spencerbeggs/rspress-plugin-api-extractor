@@ -1,5 +1,13 @@
 # @tsdoctor/snapshot
 
+## 0.7.5
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/kit | dependency | updated | 0.14.0 | 0.15.0 |
+
 ## 0.7.4
 
 ### Dependencies
