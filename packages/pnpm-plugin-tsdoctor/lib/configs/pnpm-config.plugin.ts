@@ -34,6 +34,18 @@ const plugin: ReturnType<typeof PnpmConfigPlugin> = PnpmConfigPlugin({
 					dependency: "^19.3.1",
 					peer: { value: "^19.3.0", strategy: "lock-minor" },
 				},
+				"@types/react": {
+					dependency: "^19.3.3",
+					peer: { value: "^19.3.0", strategy: "lock-minor" },
+				},
+				"@types/react-dom": {
+					dependency: "^19.3.0",
+					peer: { value: "^19.3.0", strategy: "lock-minor" },
+				},
+				"@types/node": {
+					dependency: "^26.6.11",
+					peer: { value: "^26.6.0", strategy: "lock-minor" },
+				},
 				// The official plugins an api-extractor site almost always installs beside it; served here so a
 				// site takes every RSPress piece from one catalog. Peers carried over from silk's `docs` catalog.
 				"@rspress/plugin-sitemap": {
@@ -65,6 +77,14 @@ const plugin: ReturnType<typeof PnpmConfigPlugin> = PnpmConfigPlugin({
 				vitepress: {
 					dependency: "^2.0.0-alpha.21",
 					peer: { value: "^2.0.0-alpha.21", strategy: "lock" },
+				},
+				"@shikijs/vitepress-twoslash": {
+					dependency: "^4.6.0",
+					peer: { value: "^4.6.0", strategy: "lock" },
+				},
+				"@types/node": {
+					dependency: "^26.6.11",
+					peer: { value: "^26.6.0", strategy: "lock-minor" },
 				},
 				"vitepress-plugin-api-extractor": {
 					dependency: "^0.6.12",

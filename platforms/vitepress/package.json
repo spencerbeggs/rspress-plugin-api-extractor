@@ -80,7 +80,7 @@
 		"vitepress": "catalog:docs"
 	},
 	"peerDependencies": {
-		"vitepress": "catalog:docs"
+		"vitepress": "catalog:vitepress"
 	},
 	"engines": {
 		"node": ">=24.11.0"

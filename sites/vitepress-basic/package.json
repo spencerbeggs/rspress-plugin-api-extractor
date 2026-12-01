@@ -10,9 +10,9 @@
 		"types:check": "tsc --noEmit"
 	},
 	"devDependencies": {
-		"@shikijs/vitepress-twoslash": "^4.4.3",
-		"@types/node": "catalog:effected:build",
-		"vitepress": "catalog:docs",
+		"@shikijs/vitepress-twoslash": "catalog:vitepress",
+		"@types/node": "catalog:vitepress",
+		"vitepress": "catalog:vitepress",
 		"vitepress-plugin-api-extractor": "workspace:*"
 	}
 }

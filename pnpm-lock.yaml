@@ -199,9 +199,6 @@ settings:
 
 catalogs:
   docs:
-    '@rspress/core':
-      specifier: ^2.1.5
-      version: 2.1.5
     vitepress:
       specifier: ^2.0.0-alpha.21
       version: 2.0.0-alpha.21
@@ -364,6 +361,35 @@ catalogs:
     '@effected/yaml':
       specifier: 0.31.0
       version: 0.31.0
+  rspress:
+    '@rspress/core':
+      specifier: ^2.1.5
+      version: 2.1.5
+    '@types/node':
+      specifier: ^26.6.11
+      version: 26.6.11
+    '@types/react':
+      specifier: ^19.3.3
+      version: 19.3.3
+    '@types/react-dom':
+      specifier: ^19.3.0
+      version: 19.3.0
+    react:
+      specifier: ^19.3.1
+      version: 19.3.1
+    react-dom:
+      specifier: ^19.3.1
+      version: 19.3.1
+  vitepress:
+    '@shikijs/vitepress-twoslash':
+      specifier: ^4.6.0
+      version: 4.6.0
+    '@types/node':
+      specifier: ^26.6.11
+      version: 26.6.11
+    vitepress:
+      specifier: ^2.0.0-alpha.21
+      version: 2.0.0-alpha.21
 
 overrides:
   '@effect/ai-anthropic@^4.0.0': 4.1.7
@@ -945,7 +971,7 @@ importers:
         specifier: ~0.17.0
         version: 0.17.1
       '@rspress/core':
-        specifier: catalog:docs
+        specifier: catalog:rspress
         version: 2.1.5(@rspack/core@2.3.4(@swc/helpers@0.5.24))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@tsdown/css':
         specifier: ^0.23.7
@@ -1126,22 +1152,22 @@ importers:
   sites/basic:
     devDependencies:
       '@rspress/core':
-        specifier: catalog:docs
+        specifier: catalog:rspress
         version: 2.1.5(@rspack/core@2.3.4(@swc/helpers@0.5.24))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@types/node':
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 26.6.11
       '@types/react':
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.3
       '@types/react-dom':
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.0(@types/react@19.3.3)
       react:
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.1
       react-dom:
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.1(react@19.3.1)
       rspress-plugin-api-extractor:
         specifier: workspace:*
@@ -1150,22 +1176,22 @@ importers:
   sites/effect:
     devDependencies:
       '@rspress/core':
-        specifier: catalog:docs
+        specifier: catalog:rspress
         version: 2.1.5(@rspack/core@2.3.4(@swc/helpers@0.5.24))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@types/node':
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 26.6.11
       '@types/react':
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.3
       '@types/react-dom':
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.0(@types/react@19.3.3)
       react:
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.1
       react-dom:
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.1(react@19.3.1)
       rspress-plugin-api-extractor:
         specifier: workspace:*
@@ -1174,22 +1200,22 @@ importers:
   sites/i18n:
     devDependencies:
       '@rspress/core':
-        specifier: catalog:docs
+        specifier: catalog:rspress
         version: 2.1.5(@rspack/core@2.3.4(@swc/helpers@0.5.24))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@types/node':
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 26.6.11
       '@types/react':
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.3
       '@types/react-dom':
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.0(@types/react@19.3.3)
       react:
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.1
       react-dom:
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.1(react@19.3.1)
       rspress-plugin-api-extractor:
         specifier: workspace:*
@@ -1198,22 +1224,22 @@ importers:
   sites/multi:
     devDependencies:
       '@rspress/core':
-        specifier: catalog:docs
+        specifier: catalog:rspress
         version: 2.1.5(@rspack/core@2.3.4(@swc/helpers@0.5.24))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@types/node':
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 26.6.11
       '@types/react':
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.3
       '@types/react-dom':
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.0(@types/react@19.3.3)
       react:
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.1
       react-dom:
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.1(react@19.3.1)
       rspress-plugin-api-extractor:
         specifier: workspace:*
@@ -1222,22 +1248,22 @@ importers:
   sites/versioned:
     devDependencies:
       '@rspress/core':
-        specifier: catalog:docs
+        specifier: catalog:rspress
         version: 2.1.5(@rspack/core@2.3.4(@swc/helpers@0.5.24))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@types/node':
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 26.6.11
       '@types/react':
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.3
       '@types/react-dom':
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.0(@types/react@19.3.3)
       react:
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.1
       react-dom:
-        specifier: catalog:effected:build
+        specifier: catalog:rspress
         version: 19.3.1(react@19.3.1)
       rspress-plugin-api-extractor:
         specifier: workspace:*
@@ -1246,13 +1272,13 @@ importers:
   sites/vitepress-basic:
     devDependencies:
       '@shikijs/vitepress-twoslash':
-        specifier: ^4.4.3
+        specifier: catalog:vitepress
         version: 4.6.0(supports-color@8.1.1)(typescript@7.1.0-beta)
       '@types/node':
-        specifier: catalog:effected:build
+        specifier: catalog:vitepress
         version: 26.6.11
       vitepress:
-        specifier: catalog:docs
+        specifier: catalog:vitepress
         version: 2.0.0-alpha.21(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(nprogress@0.2.0)(postcss@8.5.34)(tsx@4.23.15)(typescript@7.1.0-beta)(yaml@2.9.1)
       vitepress-plugin-api-extractor:
         specifier: workspace:*

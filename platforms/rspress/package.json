@@ -85,7 +85,7 @@
 		"@effect/vitest": "catalog:effected",
 		"@effected/toml": "catalog:effected",
 		"@microsoft/tsdoc": "~0.17.0",
-		"@rspress/core": "catalog:docs",
+		"@rspress/core": "catalog:rspress",
 		"@tsdown/css": "^0.23.7",
 		"@types/hast": "^3.0.5",
 		"@types/mdast": "^4.0.4",
@@ -100,9 +100,9 @@
 		"unified": "^11.0.5"
 	},
 	"peerDependencies": {
-		"@rspress/core": "^2.1.1",
-		"react": "catalog:effected:build:peers",
-		"react-dom": "catalog:effected:build:peers"
+		"@rspress/core": "catalog:rspress:peers",
+		"react": "catalog:rspress:peers",
+		"react-dom": "catalog:rspress:peers"
 	},
 	"engines": {
 		"node": ">=24.11.0"
