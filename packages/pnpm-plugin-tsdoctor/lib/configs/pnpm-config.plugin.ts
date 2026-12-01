@@ -57,7 +57,7 @@ const plugin: ReturnType<typeof PnpmConfigPlugin> = PnpmConfigPlugin({
 					peer: { value: "^2.0.0", strategy: "lock" },
 				},
 				"rspress-plugin-api-extractor": {
-					dependency: "^0.21.12",
+					dependency: "^0.21.13",
 					peer: { value: "^0.21.0", strategy: "lock-minor" },
 					source: "workspace",
 				},
