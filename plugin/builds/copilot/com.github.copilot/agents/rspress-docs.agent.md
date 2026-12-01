@@ -2,6 +2,11 @@
 name: rspress-docs
 description: |
   Use this agent to build or maintain the human-authored documentation of an RSPress 2.x site that uses the rspress-plugin-api-extractor package — writing guides, overviews and examples, wiring navigation and frontmatter, keeping prose in sync with a changed API model, theming, and validating the docs build. Typical triggers include "write a getting-started guide for this package", "scaffold / set up a docs site for my library", "the API changed, update the docs", and "review my docs site". NOT for editing the documented package's source or TSDoc, the plugin's generated api/ tree, or non-docs code — those become findings, never edits. See "When to invoke" in the agent body.
+skills:
+  - twoslash
+  - plugin-config
+  - doc-writer
+  - rspress-core
 tools:
   - read
   - glob
@@ -59,10 +64,3 @@ Run these phases in order. Do not skip orient — matching local conventions dep
 - **No edits to the generated tree.** The plugin owns everything under `{baseRoute}/{apiFolder}` (its MDX pages and their `_meta.json`). It is build output — rewritten and orphan-cleaned every build. You mount it with one `dir` entry in the root `_meta.json` and never author inside it. Likewise, do not edit the built model inputs (the `.api.json` and its model folder); a stale model is rebuilt upstream, not patched.
 - **No unasked nav restructuring.** Mount what you must and follow the existing sidebar/navbar organization. Do not reorganize `_nav.json` or the sidebar spine unless the task asks for it.
 - **Surface, do not guess.** When a task needs a real content decision the human owns — a site's information architecture from scratch, whether an intentionally-erroring example should stay — state the options and ask rather than inventing one silently.
-
-## Skills
-
-- twoslash
-- plugin-config
-- doc-writer
-- rspress-core
