@@ -35,8 +35,8 @@
 	"dependencies": {
 		"@effected/kit": "catalog:effected:exact",
 		"@effected/yaml": "catalog:effected:exact",
-		"@microsoft/api-extractor-model": "catalog:effected:build",
-		"@microsoft/tsdoc": "catalog:effected:build",
+		"@microsoft/api-extractor-model": "catalog:effected",
+		"@microsoft/tsdoc": "catalog:effected",
 		"@tsdoctor/vfs": "workspace:*"
 	},
 	"devDependencies": {
@@ -47,7 +47,7 @@
 		"@effected/tsconfig-json": "catalog:effected",
 		"@effected/walker": "catalog:effected",
 		"@tsdoctor/snapshot": "workspace:*",
-		"@types/node": "catalog:effected:build",
+		"@types/node": "catalog:effected",
 		"effect": "catalog:effected",
 		"typescript": "^6.0.3"
 	},

@@ -73,7 +73,7 @@ export const registryHttpClientLayer = (
 			Cause.hasInterrupts(cause)
 				? Layer.effectContext(Effect.failCause(Cause.interrupt([...Cause.interruptors(cause)][0])))
 				: fallbackLayer(
-						`proxy and TLS settings not applied, fetching external types directly: ${ErrorText.describe(Cause.squash(cause))}`,
+						`proxy and TLS settings not applied, fetching external types directly: ${ErrorText.describe(cause)}`,
 						options.onFallback,
 					),
 		),
