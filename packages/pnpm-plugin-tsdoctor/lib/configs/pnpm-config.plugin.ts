@@ -45,7 +45,7 @@ const plugin: ReturnType<typeof PnpmConfigPlugin> = PnpmConfigPlugin({
 					peer: { value: "^2.0.0", strategy: "lock" },
 				},
 				"rspress-plugin-api-extractor": {
-					dependency: "^0.21.11",
+					dependency: "^0.21.12",
 					peer: { value: "^0.21.0", strategy: "lock-minor" },
 					source: "workspace",
 				},
@@ -67,7 +67,7 @@ const plugin: ReturnType<typeof PnpmConfigPlugin> = PnpmConfigPlugin({
 					peer: { value: "^2.0.0-alpha.21", strategy: "lock" },
 				},
 				"vitepress-plugin-api-extractor": {
-					dependency: "^0.6.11",
+					dependency: "^0.6.12",
 					peer: { value: "^0.6.0", strategy: "lock-minor" },
 					source: "workspace",
 				},
