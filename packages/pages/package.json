@@ -33,7 +33,7 @@
 		"types:check": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@microsoft/api-extractor-model": "catalog:effected:build",
+		"@microsoft/api-extractor-model": "catalog:effected",
 		"@tsdoctor/model": "workspace:*",
 		"@tsdoctor/seo": "workspace:*",
 		"prettier": "^3.10.1"
@@ -46,7 +46,7 @@
 		"@effected/schema-org": "catalog:effected",
 		"@effected/tsconfig-json": "catalog:effected",
 		"@effected/walker": "catalog:effected",
-		"@types/node": "catalog:effected:build",
+		"@types/node": "catalog:effected",
 		"effect": "catalog:effected",
 		"typescript": "^6.0.3"
 	},

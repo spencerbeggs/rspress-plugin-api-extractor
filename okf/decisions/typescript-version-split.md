@@ -2,11 +2,11 @@
 type: Decision
 status: stable
 title: Packages and platforms stay on TypeScript 6 while the effected build chain runs TypeScript 7.1
-description: "packages/* and platforms/* declare typescript ^6.0.3 because the Twoslash runtime needs TypeScript 6's JS API; peerDependencyRules let the effected build chain's TypeScript 7.1 peer accept 6, and the fixture modules take TypeScript from catalog:effected:build."
+description: "packages/* and platforms/* declare typescript ^6.0.3 because the Twoslash runtime needs TypeScript 6's JS API; peerDependencyRules let the effected build chain's TypeScript 7.1 peer accept 6, and the fixture modules take TypeScript from catalog:effected."
 tags: [deps, compat, dx]
 generated:
   by: okfit/claude-code
-  at: 2026-11-09T18:10:55Z
+  at: 2026-12-01T04:15:23Z
 sources:
   - id: workspace-yaml
     resource: ../../pnpm-workspace.yaml
@@ -23,7 +23,7 @@ verified:
     at: 2026-11-25T18:56:58Z
 x-okfit-integrity:
   generated:
-    body: 88634dd59c699424
+    body: 09a50b4f2d795ea6
   verified:
     by: human:spencer
     at: 2026-11-25T18:56:58Z
@@ -49,10 +49,11 @@ Every `packages/*` and `platforms/*` workspace declares
 and `@effected/plugin>typescript` accept `6`, so installing the build
 chain beside TypeScript 6 is not a peer conflict.[^workspace-yaml] The
 fixture modules, which have no runtime TypeScript dependency, take
-`typescript` from `catalog:effected:build`[^kitchensink-pkg], the catalog
+`typescript` from `catalog:effected`[^kitchensink-pkg], the catalog
 that also supplies the toolchain devDependencies (`@types/node`,
-`@microsoft/api-extractor-model` and the rest) formerly drawn from
-`catalog:build`.
+`@microsoft/api-extractor-model` and the rest); the separate
+`catalog:effected:build` that once held them was folded into it in
+`@effected/pnpm-plugin-effected` 0.28.0.
 
 ## Alternatives rejected
 

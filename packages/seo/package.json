@@ -38,7 +38,7 @@
 	"devDependencies": {
 		"@effected/package-json": "catalog:effected",
 		"@effected/schema-org": "catalog:effected",
-		"@types/node": "catalog:effected:build",
+		"@types/node": "catalog:effected",
 		"effect": "catalog:effected",
 		"typescript": "^6.0.3"
 	},

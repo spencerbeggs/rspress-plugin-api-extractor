@@ -60,7 +60,7 @@
 		"@effected/walker": "catalog:effected:exact",
 		"@effected/xdg": "catalog:effected:exact",
 		"@effected/yaml": "catalog:effected:exact",
-		"@microsoft/api-extractor-model": "catalog:effected:build",
+		"@microsoft/api-extractor-model": "catalog:effected",
 		"@shikijs/twoslash": "^4.6.0",
 		"@shikijs/vitepress-twoslash": "^4.4.3",
 		"@tsdoctor/bundle": "workspace:*",
@@ -76,7 +76,7 @@
 	"devDependencies": {
 		"@effect/vitest": "catalog:effected",
 		"@effected/toml": "catalog:effected",
-		"@types/node": "catalog:effected:build",
+		"@types/node": "catalog:effected",
 		"vitepress": "catalog:docs"
 	},
 	"peerDependencies": {

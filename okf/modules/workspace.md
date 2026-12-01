@@ -7,11 +7,11 @@ resource: ../..
 tags: [architecture, dx, ci, release, compat]
 generated:
   by: okfit/claude-code
-  at: 2026-11-28T19:11:52Z
+  at: 2026-12-01T04:15:23Z
 status: stable
 x-okfit-integrity:
   generated:
-    body: d88d7dcf3d0a4538
+    body: bbfbf92d1e37c122
 ---
 
 # The tsdoctor monorepo workspace
@@ -138,7 +138,7 @@ their source — see
 
 Packages and platforms stay on TypeScript 6 while the effected build
 chain declares a TypeScript 7.1 peer; toolchain devDependencies come from
-`catalog:effected:build` — see
+`catalog:effected` — see
 [`../decisions/typescript-version-split.md`](../decisions/typescript-version-split.md).
 
 ## Testing

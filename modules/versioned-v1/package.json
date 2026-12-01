@@ -23,8 +23,8 @@
 		"types:check": "tsc --noEmit"
 	},
 	"devDependencies": {
-		"@types/node": "catalog:effected:build",
-		"typescript": "catalog:effected:build"
+		"@types/node": "catalog:effected",
+		"typescript": "catalog:effected"
 	},
 	"publishConfig": {}
 }

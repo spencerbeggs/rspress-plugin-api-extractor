@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-01
+
+* Updated Packages and platforms stay on TypeScript 6 while the effected build chain runs TypeScript 7.1
+* Updated The tsdoctor monorepo workspace
+
 ## 2026-11-28
 
 * Updated The tsdoctor monorepo workspace
