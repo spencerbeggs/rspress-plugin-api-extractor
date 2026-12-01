@@ -55,10 +55,7 @@ jobs:
             @effected/pnpm-plugin-effected
             @vitest-agent/pnpm-plugin-vitest-agent
           dependencies: |
-            @effected/*
             @okfit/*
-            @savvy-web/*
-            @vitest-agent/*
             @shikijs/twoslash
             @typescript/vfs
             @types/hast
