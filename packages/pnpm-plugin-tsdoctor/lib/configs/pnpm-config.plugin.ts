@@ -111,6 +111,23 @@ const plugin: ReturnType<typeof PnpmConfigPlugin> = PnpmConfigPlugin({
 		],
 		commit: { scope: "pnpm-plugin-tsdoctor" },
 	},
+	peerDependencyRules: {
+		allowedVersions: {
+			"@napi-rs/wasm-runtime>@emnapi/core": "^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4",
+			"@napi-rs/wasm-runtime>@emnapi/runtime": "^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4",
+		},
+	},
+	// Export-only: `pnpm:export` writes this repository's own pnpm-workspace.yaml. Here the config
+	// dependencies install the day they ship, and so does Vitest: this repo's `vitest` catalog
+	// moves only through a deliberate `pnpm:up`, so a quarantine would only block the upgrade it
+	// was chosen for. That reasoning holds for this repo, not for consumers, which is why these
+	// entries are local. Ignored by the build and the shipped pnpmfile.
+	local: {
+		minimumReleaseAgeExclude: {
+			value: ["@effected/pnpm-plugin-effected", "@savvy-web/pnpm-plugin-silk", "@okfit/pnpm-plugin-okfit"],
+			strategy: "union",
+		},
+	},
 });
 
 export default plugin;

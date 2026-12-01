@@ -54,13 +54,15 @@ jobs:
             @savvy-web/pnpm-plugin-silk
             @effected/pnpm-plugin-effected
             @vitest-agent/pnpm-plugin-vitest-agent
+            @okfit/pnpm-plugin-okfit
           dependencies: |
-            @okfit/*
             @shikijs/twoslash
             @typescript/vfs
             @types/hast
             @types/mdast
             @types/unist
+            pluginfinity
+            rolldown-pnpm-config
             clsx
             gray-matter
             hast-util-to-jsx-runtime

@@ -27,7 +27,7 @@
 	"devDependencies": {
 		"@resvg/resvg-js": "^2.6.2",
 		"@types/node": "catalog:effected",
-		"satori": "^0.63.2",
+		"satori": "^0.64.2",
 		"typescript": "catalog:effected"
 	},
 	"publishConfig": {}
