@@ -1,5 +1,11 @@
 # @tsdoctor/ai-plugins
 
+## 0.20.3
+
+### Maintenance
+
+- Tweaks peer dependency allowed rules.
+
 ## 0.20.2
 
 ### Maintenance

@@ -1,5 +1,11 @@
 # @tsdoctor/pnpm-plugin-tsdoctor
 
+## 0.2.2
+
+### Maintenance
+
+- Tweaks peer dependency allowed rules.
+
 ## 0.2.1
 
 ### Maintenance
