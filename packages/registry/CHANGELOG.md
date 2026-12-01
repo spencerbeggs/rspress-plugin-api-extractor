@@ -1,5 +1,15 @@
 # @tsdoctor/registry
 
+## 0.7.14
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/files | dependency | updated | 0.6.0 | 0.7.0 |
+| @effected/package-json | dependency | updated | 0.33.1 | 0.33.2 |
+| @effected/xdg | peerDependency | updated | ^0.26.0 | ^0.27.0 |
+
 ## 0.7.13
 
 ### Dependencies

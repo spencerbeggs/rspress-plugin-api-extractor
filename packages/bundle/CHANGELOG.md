@@ -1,5 +1,13 @@
 # @tsdoctor/bundle
 
+## 0.9.13
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/xdg | peerDependency | updated | ^0.26.0 | ^0.27.0 |
+
 ## 0.9.12
 
 ### Dependencies
