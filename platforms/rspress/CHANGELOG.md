@@ -1,5 +1,13 @@
 # rspress-plugin-api-extractor
 
+## 0.21.13
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @rspress/core | peerDependency | updated | ^2.1.1 | ^2.1.0 |
+
 ## 0.21.12
 
 ### Dependencies
