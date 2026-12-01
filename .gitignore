@@ -61,3 +61,6 @@ docs/superpowers
 */**/.claude/
 .claude/handoffs/
 .okfit-migration/
+
+# rolldown-pnpm-config sync writes the commit message here; the Catalog Sync workflow reads it.
+.changeset/catalog-sync.commit.txt

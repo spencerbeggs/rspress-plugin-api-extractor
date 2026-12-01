@@ -24,3 +24,18 @@ if ! in_ci; then
 		exit 1
 	fi
 fi
+
+# The pnpm config plugin's catalog gate: membership, and that the catalogs
+# exported into pnpm-workspace.yaml match what the BUILT pnpmfile serves.
+# Offline. It calls the CLI directly: `pnpm catalog:check --local` becomes
+# `sync --check --local`, a usage error. CI runs the same gate through the
+# Catalog Sync workflow.
+(
+	if in_ci; then
+		exit 0
+	fi
+
+	pnpm exec turbo run build --filter="@tsdoctor/pnpm-plugin-tsdoctor" --output-logs=errors-only &&
+		cd "$ROOT/packages/pnpm-plugin-tsdoctor" &&
+		pnpm exec rolldown-pnpm-config sync --local "lib/configs/pnpm-config.plugin.ts"
+) || exit $?

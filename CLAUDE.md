@@ -42,6 +42,7 @@ Workspace globs (`pnpm-workspace.yaml`): `modules/*`, `packages/*`,
 | `packages/snapshot/` | `@tsdoctor/snapshot` | Publishable | Incremental-build snapshot store (SQLite via `@effected/store`) + content hashing |
 | `packages/seo/` | `@tsdoctor/seo` | Publishable | Framework-neutral `<head>` metadata: `HeadTag`, canonical, OG/Twitter, attribution, JSON-LD |
 | `packages/pages/` | `@tsdoctor/pages` | Publishable | Framework-neutral page IR: block vocabulary, `ApiItem` → `Page` builders, navigation tree, example preparation, plain-markdown emitter, llms.txt text transforms |
+| `packages/pnpm-plugin-tsdoctor/` | `@tsdoctor/pnpm-plugin-tsdoctor` | Publishable | pnpm config dependency serving `catalog:rspress` / `catalog:vitepress` (each adapter + its framework peers); `pnpm:up`/`pnpm:export` are user-run |
 | `plugin/` | `@tsdoctor/ai-plugins` | Yes (not on npm) | The api-docs agent plugin: one pluginfinity source built into `builds/claude/` and `builds/copilot/` |
 | `modules/kitchensink/` | `@modules/kitchensink` | Yes | Full API Extractor feature coverage |
 | `modules/effect-kit/` | `@modules/effect-kit` | Yes | Effect-TS API patterns (Schema.Class, synthetic bases) |
