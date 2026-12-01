@@ -11,10 +11,9 @@ A published pnpm **config dependency** (not a library): it serves `catalog:rspre
 
 ## Rules
 
-- **This package is absent from its own catalogs, and must stay absent.** Catalogue it and every rewrite bumps it: a release loop with no termination condition.
-- Never hand-edit the `rspress-plugin-api-extractor` range; `sync` owns it.
+- **This package is absent from its own catalogs, and must stay absent.** Catalogue it and every rewrite bumps it: a release loop with no termination condition. Nothing checks this yet; spencerbeggs/rolldown-pnpm-config#373 asks the build to reject it.
+- Never hand-edit the two adapter ranges (`rspress-plugin-api-extractor`, `vitepress-plugin-api-extractor`); `sync` owns them.
 - Peers use `catalog:<name>:peers`, never `catalog:<name>` (`pnpm pack` would publish the dependency range).
 - **User-run only:** `pnpm pnpm:up` and `pnpm pnpm:export` (root aliases). Agents may run `pnpm pnpm:preview` and `pnpm catalog:check`.
 - **Never serve a third-party name in `minimumReleaseAgeExclude`**: lists union across plugins and a consumer cannot subtract an entry.
 - Membership counts `publishConfig.access === "public"`, never `private`.
-- The tests import the built `dist/prod/npm/pkg/pnpmfile.mjs`; the root `vitest.setup.ts` builds this package before the suite.

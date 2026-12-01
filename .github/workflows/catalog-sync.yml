@@ -1,24 +1,9 @@
-# Catalog Sync: keeps the plugin's own catalog at the versions the next release
-# will publish. Copy to .github/workflows/catalog-sync.yml and replace every
-# placeholder:
+# Catalog Sync: on the changesets release PR (changeset-release/main), runs
+# `rolldown-pnpm-config sync --check` over packages/pnpm-plugin-tsdoctor and, on
+# drift, commits the sync result to main through createCommitOnBranch, as the App.
 #
-#   packages/pnpm-plugin-tsdoctor     the plugin package directory, relative to the repository
-#                    root (for example packages/pnpm-plugin-acme)
-#   lib/configs/pnpm-config.plugin.ts    the config file, relative to packages/pnpm-plugin-tsdoctor (for example
-#                    lib/configs/pnpm-config.plugin.ts)
-#   @tsdoctor/pnpm-plugin-tsdoctor the plugin's package name (for example @acme/pnpm-plugin-acme)
-#   spencerbeggs/tsdoctor   the repository owner and name, for the App token scope
-#   APP_CLIENT_ID  the name of the repository variable holding the GitHub
-#                    App's client id (for example APP_CLIENT_ID)
-#   APP_PRIVATE_KEY the name of the repository secret holding the App's
-#                    private key (for example APP_PRIVATE_KEY)
-#
-# If you set sync.commit.messagePath, change COMMIT_MESSAGE_PATH below to match.
-#
-# The commit lands on main through createCommitOnBranch, as the App. If main
-# has branch protection or a ruleset (required reviews, required checks), the
-# App must be on its bypass list, or the commit step fails.
-# Release flow assumed: the changesets release PR from changeset-release/main.
+# Needs the repository variable APP_CLIENT_ID and the secret APP_PRIVATE_KEY.
+# If main has branch protection or a ruleset, the App must be on its bypass list.
 name: Catalog Sync
 
 on:
