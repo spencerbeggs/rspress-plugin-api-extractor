@@ -1,0 +1,17 @@
+# @tsdoctor/pnpm-plugin-tsdoctor
+
+## 0.1.0
+
+### Features
+
+- First release of `@tsdoctor/pnpm-plugin-tsdoctor`, a pnpm config dependency serving two catalogs. `catalog:rspress` carries `rspress-plugin-api-extractor` with `@rspress/core`, `@rspress/plugin-sitemap`, `rspress-plugin-mermaid`, `react` and `react-dom`. `catalog:vitepress` carries `vitepress-plugin-api-extractor` with `vitepress`. Each has a `:peers` twin for `peerDependencies`. Install it with `pnpm add --config @tsdoctor/pnpm-plugin-tsdoctor`.
+
+### Maintenance
+
+#### Updates 1 catalog:rspress version
+
+- `rspress-plugin-api-extractor` ^0.21.11 -> ^0.21.12 (peer ^0.21.0)
+
+#### Updates 1 catalog:vitepress version
+
+- `vitepress-plugin-api-extractor` ^0.6.11 -> ^0.6.12 (peer ^0.6.0)
