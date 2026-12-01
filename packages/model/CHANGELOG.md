@@ -1,5 +1,15 @@
 # @tsdoctor/model
 
+## 0.10.15
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/kit | dependency | updated | 0.15.0 | 0.16.0 |
+| @tsdoctor/vfs | dependency | updated | 0.7.11 | 0.7.12 |
+| @effected/markdown | peerDependency | updated | ^0.34.0 | ^0.35.0 |
+
 ## 0.10.14
 
 ### Dependencies

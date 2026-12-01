@@ -1,5 +1,31 @@
 # rspress-plugin-api-extractor
 
+## 0.21.14
+
+### Bug Fixes
+
+#### Registry fallback warning names every failure
+
+- The "proxy and TLS settings not applied" warning now lists every reason npm configuration failed to load, separated by semicolons, instead of only the first one. A single failure reads as before.
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/config-file | dependency | updated | 0.34.0 | 0.35.0 |
+| @effected/files | dependency | updated | 0.7.0 | 0.8.0 |
+| @effected/kit | dependency | updated | 0.15.0 | 0.16.0 |
+| @effected/markdown | dependency | updated | 0.34.0 | 0.35.0 |
+| @effected/memfs | dependency | updated | 0.30.0 | 0.30.1 |
+| @effected/package-json | dependency | updated | 0.33.2 | 0.33.3 |
+| @effected/xdg | dependency | updated | 0.27.0 | 0.28.0 |
+| @tsdoctor/bundle | dependency | updated | 0.9.13 | 0.9.14 |
+| @tsdoctor/model | dependency | updated | 0.10.14 | 0.10.15 |
+| @tsdoctor/pages | dependency | updated | 0.5.16 | 0.5.17 |
+| @tsdoctor/registry | dependency | updated | 0.7.14 | 0.7.15 |
+| @tsdoctor/snapshot | dependency | updated | 0.7.5 | 0.7.6 |
+| @tsdoctor/vfs | dependency | updated | 0.7.11 | 0.7.12 |
+
 ## 0.21.13
 
 ### Dependencies
