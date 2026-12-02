@@ -1,5 +1,17 @@
 # rspress-plugin-api-extractor
 
+## 0.21.15
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/files | dependency | updated | 0.8.0 | 0.8.1 |
+| @effected/github | dependency | updated | 0.34.1 | 0.35.0 |
+| @effected/glob | dependency | updated | 0.23.1 | 0.23.2 |
+| @tsdoctor/bundle | dependency | updated | 0.9.14 | 0.9.15 |
+| @tsdoctor/registry | dependency | updated | 0.7.15 | 0.7.16 |
+
 ## 0.21.14
 
 ### Bug Fixes
