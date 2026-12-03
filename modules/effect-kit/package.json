@@ -23,7 +23,7 @@
 	},
 	"scripts": {
 		"build": "effected package build",
-		"types:check": "tsc --noEmit"
+		"types:check": "effect-tsgo tsc --noEmit"
 	},
 	"devDependencies": {
 		"@types/node": "catalog:effected",
