@@ -5,7 +5,7 @@ title: Effect v4 only
 description: The whole monorepo runs on Effect v4 exclusively, pinned through the catalog:effected pnpm catalog, with no v3-shaped code anywhere.
 generated:
   by: okfit/claude-code
-  at: 2026-11-12T02:39:25Z
+  at: 2026-12-03T05:53:00Z
 tags: [compat, architecture]
 sources:
   - id: workspace
@@ -25,7 +25,7 @@ verified:
     at: 2026-11-25T18:56:58Z
 x-okfit-integrity:
   generated:
-    body: fdd738caac9b3926
+    body: 6ad2a4d7bbd74412
   verified:
     by: human:spencer
     at: 2026-11-25T18:56:58Z
@@ -40,7 +40,7 @@ Effect v4 is a ground-up redesign, not an incremental release on v3: modules suc
 
 ## Decision
 
-The entire monorepo runs on Effect v4 exclusively, held to one Effect minor (`~4.1.1`) through the `catalog:effected` pnpm catalog. That single catalog, which also carries the `@effected/*` kit, is supplied by the `@effected/pnpm-plugin-effected` config dependency declared under `configDependencies` in `../../pnpm-workspace.yaml`, loaded before the workspace resolves rather than hand-pinned per package. `@effect/platform` and `@effect/sql` no longer exist as separate v3 packages in this tree; `@effect/platform-node` remains because the node-platform bindings were not absorbed into core. No module in the codebase should carry v3-era framing (a v3 import path, a v3 construction idiom) even where the v4 replacement is superficially similar. The vendored, sparse-checkout copy at `../../.repos/effect` (pinned per `../../.repos/config.json`'s `effect` entry) is the settled authority for what exists in the installed version and its exact signature.
+The entire monorepo runs on Effect v4 exclusively, held to one Effect minor (`~4.2.0`) through the `catalog:effected` pnpm catalog. That single catalog, which also carries the `@effected/*` kit, is supplied by the `@effected/pnpm-plugin-effected` config dependency declared under `configDependencies` in `../../pnpm-workspace.yaml`, loaded before the workspace resolves rather than hand-pinned per package. `@effect/platform` and `@effect/sql` no longer exist as separate v3 packages in this tree; `@effect/platform-node` remains because the node-platform bindings were not absorbed into core. No module in the codebase should carry v3-era framing (a v3 import path, a v3 construction idiom) even where the v4 replacement is superficially similar. The vendored, sparse-checkout copy at `../../.repos/effect` (pinned per `../../.repos/config.json`'s `effect` entry) is the settled authority for what exists in the installed version and its exact signature.
 
 Concrete idiom consequences that follow from the v4-only line: services are declared as `Context.Service<Self, Shape>()("id")`; schema unions and literal sets are written `Schema.Union([a, b])` and `Schema.Literals([...])`; error-channel inspection goes through `Effect.result` yielding a `Result` and recovery through `Effect.catch`; `Schema.mutable` is restricted to array schemas; `Data.TaggedError` and `Data.taggedEnum` are unchanged from v3 and used as before.
 

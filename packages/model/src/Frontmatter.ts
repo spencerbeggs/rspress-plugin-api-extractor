@@ -1,6 +1,6 @@
 import { FrontmatterSource, FrontmatterSourceBlock, FrontmatterSourceSplit } from "@effected/markdown";
 import { Yaml, YamlStringifyOptions } from "@effected/yaml";
-import { Effect } from "effect";
+import { Effect, String as Str } from "effect";
 
 /**
  * A parsed frontmatter document: the decoded frontmatter data and the body
@@ -92,7 +92,7 @@ export function parseFrontmatter(source: string): ParsedFrontmatter {
 	if (split.frontmatter === undefined || split.frontmatter.format !== "yaml") {
 		return { data: {}, content: split.body };
 	}
-	if (split.frontmatter.value.trim() === "") {
+	if (!Str.hasNonWhitespace(split.frontmatter.value)) {
 		return { data: {}, content: split.body };
 	}
 
