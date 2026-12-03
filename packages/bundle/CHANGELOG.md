@@ -1,5 +1,28 @@
 # @tsdoctor/bundle
 
+## 0.10.0
+
+### Breaking Changes
+
+- The `effect` peer dependency is now `~4.2.0`, and every `@effected/*` peer moves to its release built on Effect 4.2. Projects still on Effect 4.1 must upgrade to Effect 4.2 and the matching `@effected/*` releases before installing this version. The `@effected/*` releases built on Effect 4.1 declare an `effect` peer of `~4.1`, so the two lines cannot be mixed.
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/glob | dependency | updated | 0.23.2 | 0.24.0 |
+| @effected/images | dependency | updated | 0.10.0 | 0.11.0 |
+| @effected/walker | dependency | updated | 0.33.0 | 0.34.0 |
+| @effected/github | peerDependency | updated | ^0.35.0 | ^0.36.0 |
+| @effected/jsonc | peerDependency | updated | ^0.25.0 | ^0.26.0 |
+| @effected/manifest | peerDependency | updated | ^0.2.0 | ^0.3.0 |
+| @effected/npm | peerDependency | updated | ^0.35.0 | ^0.36.0 |
+| @effected/package-json | peerDependency | updated | ^0.33.0 | ^0.34.0 |
+| @effected/store | peerDependency | updated | ^0.25.0 | ^0.26.0 |
+| @effected/tsconfig-json | peerDependency | updated | ^0.26.0 | ^0.27.0 |
+| @effected/xdg | peerDependency | updated | ^0.28.0 | ^0.29.0 |
+| effect | peerDependency | updated | ~4.1.0 | ~4.2.0 |
+
 ## 0.9.15
 
 ### Dependencies

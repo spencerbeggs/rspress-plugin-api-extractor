@@ -1,5 +1,20 @@
 # @tsdoctor/seo
 
+## 0.7.0
+
+### Breaking Changes
+
+- The `effect` peer dependency is now `~4.2.0`, and every `@effected/*` peer moves to its release built on Effect 4.2. Projects still on Effect 4.1 must upgrade to Effect 4.2 and the matching `@effected/*` releases before installing this version. The `@effected/*` releases built on Effect 4.1 declare an `effect` peer of `~4.1`, so the two lines cannot be mixed.
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/spdx | dependency | updated | 0.20.0 | 0.21.0 |
+| @effected/package-json | peerDependency | updated | ^0.33.0 | ^0.34.0 |
+| @effected/schema-org | peerDependency | updated | ^0.15.0 | ^0.16.0 |
+| effect | peerDependency | updated | ~4.1.0 | ~4.2.0 |
+
 ## 0.6.6
 
 ### Dependencies
