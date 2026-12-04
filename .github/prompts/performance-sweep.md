@@ -141,7 +141,7 @@ Comment the load-bearing part. A bare `{ concurrency: 8 }` reads as a tuning kno
 From the repository root:
 
 ```bash
-pnpm exec vitest run packages/<pkg> --coverage.enabled=false
+pnpm exec vitest run packages/<pkg>
 pnpm turbo run types:check --filter @effected/<pkg>
 pnpm lint
 pnpm lint:md
@@ -149,7 +149,6 @@ pnpm lint:md
 
 Notes that will otherwise cost a cycle:
 
-- A scoped test run **fails the repo-wide coverage thresholds by design**. Pass `--coverage.enabled=false`, and read the Tests line rather than the exit code.
 - Never invoke `biome` or `markdownlint-cli2` directly; use the `pnpm` scripts. Passing explicit paths to markdownlint widens the run instead of narrowing it.
 - Never invoke the package builder (`effected package build`) directly. Build through `pnpm build --filter @effected/<pkg>`.
 - Do not hand-format. The pre-commit hook runs Biome over staged files and re-stages the result. It also strips the executable bit from `.sh` files, which is deliberate.

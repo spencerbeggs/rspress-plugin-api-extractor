@@ -2,6 +2,8 @@
  * Opt-in real-network suite against the live jsDelivr CDN. Enable with
  * `TS_VFS_E2E=1 pnpm vitest run packages/ts-vfs`. Network-tolerant: skipped
  * by default so CI never depends on CDN availability.
+ *
+ * @module-tag e2e
  */
 
 import { mkdtempSync } from "node:fs";
