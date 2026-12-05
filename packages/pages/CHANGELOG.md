@@ -1,5 +1,26 @@
 # @tsdoctor/pages
 
+## 0.6.1
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @tsdoctor/model | dependency | updated | 0.11.0 | 0.11.1 |
+| @tsdoctor/seo | dependency | updated | 0.7.0 | 0.7.1 |
+| @effected/markdown | peerDependency | updated | ^0.36.0 | ^0.37.0 |
+| @effected/package-json | peerDependency | updated | ^0.34.0 | ^0.35.0 |
+| @effected/schema-org | peerDependency | updated | ^0.16.0 | ^0.17.0 |
+| @effected/tsconfig-json | peerDependency | updated | ^0.27.0 | ^0.28.0 |
+
+[#482][#482]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#482]: https://github.com/spencerbeggs/tsdoctor/pull/482
+
 ## 0.6.0
 
 ### Breaking Changes
