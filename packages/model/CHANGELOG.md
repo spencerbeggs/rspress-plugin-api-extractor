@@ -1,5 +1,25 @@
 # @tsdoctor/model
 
+## 0.11.1
+
+### Dependencies
+
+| Dependency | Type | Action | From | To |
+| --- | --- | --- | --- | --- |
+| @effected/kit | dependency | updated | 0.17.0 | 0.18.0 |
+| @effected/yaml | dependency | updated | 0.32.0 | 0.33.0 |
+| @tsdoctor/vfs | dependency | updated | 0.8.0 | 0.8.1 |
+| @effected/markdown | peerDependency | updated | ^0.36.0 | ^0.37.0 |
+| @effected/tsconfig-json | peerDependency | updated | ^0.27.0 | ^0.28.0 |
+
+[#482][#482]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#482]: https://github.com/spencerbeggs/tsdoctor/pull/482
+
 ## 0.11.0
 
 ### Breaking Changes
